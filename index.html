@@ -1,1 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Student Tutoring</title>
+<style>
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background: #f4f6f8;
+        color: #333;
+    }
+
+    header {
+        background: #1e2a38;
+        color: white;
+        padding: 20px;
+        text-align: center;
+    }
+
+    nav {
+        background: #16202b;
+        padding: 10px;
+        text-align: center;
+    }
+
+    nav a {
+        color: white;
+        margin: 0 15px;
+        text-decoration: none;
+        font-weight: bold;
+    }
+
+    nav a:hover {
+        color: #00bcd4;
+    }
+
+    .hero {
+        padding: 60px 20px;
+        text-align: center;
+        background: linear-gradient(to right, #1e2a38, #2f4054);
+        color: white;
+    }
+
+    .hero h1 {
+        font-size: 40px;
+    }
+
+    .container {
+        padding: 40px 20px;
+        max-width: 1000px;
+        margin: auto;
+    }
+
+    .card {
+        background: white;
+        padding: 20px;
+        margin: 20px 0;
+        border-radius: 12px;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    .subjects {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        gap: 20px;
+    }
+
+    .button {
+        display: inline-block;
+        margin-top: 15px;
+        padding: 12px 20px;
+        background: #00bcd4;
+        color: white;
+        border-radius: 8px;
+        text-decoration: none;
+        border: none;
+        cursor: pointer;
+    }
+
+    .button:hover {
+        background: #0097a7;
+    }
+
+    input, textarea {
+        width: 100%;
+        padding: 10px;
+        margin-top: 10px;
+        border-radius: 6px;
+        border: 1px solid #ccc;
+        font-size: 14px;
+    }
+
+    footer {
+        background: #1e2a38;
+        color: white;
+        text-align: center;
+        padding: 15px;
+    }
+</style>
+</head>
+<body>
+
+<header>
+    <h1>Student Tutoring</h1>
+    <p>Affordable, friendly support for Years 3–8</p>
+</header>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#subjects">Subjects</a>
+    <a href="#pricing">Pricing</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section class="hero">
+    <h1>Simple, Effective Tutoring</h1>
+    <p>All subjects • Years 3–8 • Personalised help</p>
+    <a href="#contact" class="button">Get Started</a>
+</section>
+
+<div class="container">
+
+    <section id="about" class="card">
+        <h2>About</h2>
+        <p>I offer friendly, supportive tutoring for students in Years 3 to 8. Sessions are tailored to each student, helping build confidence, improve understanding, and prepare for tests in a relaxed way.</p>
+    </section>
+
+    <section id="subjects" class="card">
+        <h2>Subjects</h2>
+        <p>Support available across all core subjects:</p>
+        <div class="subjects">
+            <div class="card">
+                <h3>Maths</h3>
+                <p>Clear explanations and practice.</p>
+            </div>
+            <div class="card">
+                <h3>English</h3>
+                <p>Reading, writing, and comprehension.</p>
+            </div>
+            <div class="card">
+                <h3>Science</h3>
+                <p>Basic concepts made easy to understand.</p>
+            </div>
+            <div class="card">
+                <h3>Other Subjects</h3>
+                <p>Help with homework and general support.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="pricing" class="card">
+        <h2>Pricing</h2>
+        <h3>£5 per hour</h3>
+        <p>Affordable tutoring with a focus on helping students improve without pressure.</p>
+    </section>
+
+    <section id="contact" class="card">
+        <h2>Contact</h2>
+        <form action="https://formspree.io/f/xzdoddnk" method="POST">
+            <label>Name</label>
+            <input type="text" name="name" required>
+
+            <label>Email</label>
+            <input type="email" name="email" required>
+
+            <label>Message</label>
+            <textarea name="message" rows="5" required></textarea>
+
+            <button type="submit" class="button">Send Message</button>
+        </form>
+        <p style="margin-top:10px; font-size: 13px; color:#666;">Form powered by Formspree</p>
+    </section>
+
+</div>
+
+<footer>
+    <p>&copy; 2026 Student Tutoring. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
 
